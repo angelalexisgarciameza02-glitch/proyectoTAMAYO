@@ -1,0 +1,295 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f8f3ee;
+}
+
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+    width:220px;
+    background:white;
+    border-right:1px solid #eee;
+    padding:25px;
+}
+
+.sidebar h2{
+    color:#ff5ba7;
+    margin-bottom:30px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:5px;
+}
+
+.activo{
+    background:#ffe5f1;
+    color:#ff5ba7;
+}
+
+.main{
+    flex:1;
+}
+
+.topbar{
+    background:white;
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 25px;
+}
+
+.topbar button{
+    background:#ff5ba7;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+}
+
+.contenido{
+    padding:25px;
+}
+
+.contenido h1{
+    color:#684e4e;
+}
+
+.contenido p{
+    color:#888;
+    margin-top:10px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+}
+
+.card span{
+    color:#888;
+    font-size:13px;
+}
+
+.card h2{
+    margin-top:10px;
+    color:#684e4e;
+}
+
+.card small{
+    display:block;
+    margin-top:6px;
+    color:#999;
+    font-size:12px;
+}
+
+.controles-tabla{
+    background:white;
+    border-radius:12px 12px 0 0;
+    margin-top:25px;
+    border-bottom:1px solid #eee;
+}
+
+.pestanas{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:15px 20px 0;
+    border-bottom:1px solid #eee;
+    font-size:13px;
+    color:#888;
+}
+
+.pestana{
+    padding-bottom:12px;
+}
+
+.pestana.activa{
+    color:#684e4e;
+    border-bottom:2px solid #ff5ba7;
+}
+
+.pestana b{
+    background:#f8f3ee;
+    padding:2px 7px;
+    border-radius:10px;
+    font-size:11px;
+    margin-left:4px;
+}
+
+.pestana.activa b{
+    background:#ffe5f1;
+    color:#ff5ba7;
+}
+
+.nota-tabla{
+    margin-left:auto;
+    padding-bottom:12px;
+    font-size:12px;
+    color:#999;
+}
+
+.filtros{
+    display:flex;
+    gap:10px;
+    padding:15px 20px;
+}
+
+.filtros input{
+    flex:1;
+    padding:10px 12px;
+    border:1px solid #eee;
+    border-radius:8px;
+    background:#fcfaf8;
+}
+
+.filtros select,
+.btn-secundario{
+    padding:10px 14px;
+    border:1px solid #eee;
+    border-radius:8px;
+    background:white;
+    color:#684e4e;
+}
+
+.tabla{
+    background:white;
+    border-radius:0 0 12px 12px;
+    overflow:hidden;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+    text-align:left;
+}
+
+th{
+    color:#888;
+    font-size:12px;
+    background:#fcfaf8;
+}
+
+td{
+    font-size:13px;
+    color:#684e4e;
+}
+
+td span,
+td small{
+    display:block;
+}
+
+td small{
+    color:#999;
+    font-size:11px;
+    margin-top:2px;
+}
+
+.cliente-info{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.iniciales{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    display:flex !important;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+}
+
+.iniciales.rosa{
+    background:#ffe5f1;
+    color:#ff5ba7;
+}
+
+.iniciales.azul{
+    background:#e3f2fd;
+    color:#3b82f6;
+}
+
+.iniciales.morado{
+    background:#f3e8ff;
+    color:#9333ea;
+}
+
+.etiqueta{
+    display:inline-block !important;
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:11px;
+}
+
+.etiqueta.frecuente{
+    background:#ffe5f1;
+    color:#ff5ba7;
+}
+
+.etiqueta.habitual{
+    background:#f8f3ee;
+    color:#684e4e;
+}
+
+.etiqueta.nuevo{
+    background:#e0f2fe;
+    color:#0284c7;
+}
+
+.pie-tabla{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    font-size:12px;
+    color:#888;
+}
+
+.paginacion{
+    display:flex;
+    gap:5px;
+}
+
+.paginacion button{
+    border:1px solid #eee;
+    background:white;
+    padding:5px 10px;
+    border-radius:6px;
+    color:#684e4e;
+}
+
+.paginacion .activa{
+    background:#ffe5f1;
+    color:#ff5ba7;
+    border-color:#ffe5f1;
+}
