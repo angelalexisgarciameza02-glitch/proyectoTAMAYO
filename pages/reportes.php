@@ -85,7 +85,7 @@
                 <small class="compare-note">Comparado con el 1–20 de septiembre</small>
             </div>
 
-            <!-- 3 Tarjetas superiores (reutilizando .cards y .card) -->
+            <!-- 3 Tarjetas superiores -->
             <div class="cards cards-3">
 
                 <div class="card card-metric">
@@ -117,7 +117,7 @@
 
             </div>
 
-            <!-- Sección inferior en dos columnas (reutilizando .grid-main y .panel) -->
+            <!-- Sección inferior en dos columnas -->
             <div class="grid-main bottom-grid">
 
                 <!-- Productos más vendidos -->

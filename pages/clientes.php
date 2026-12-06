@@ -9,7 +9,6 @@
 
 <div class="container">
 
-    <!-- SIDEBAR (Misma estructura y tamaños que tu código base) -->
     <aside class="sidebar">
 
         <div>
@@ -64,7 +63,7 @@
                 </button>
             </div>
 
-            <!-- TARJETAS DE MÉTRICAS (3 columnas como en la imagen) -->
+            <!-- TARJETAS DE MÉTRICAS -->
             <div class="cards cards-3">
 
                 <div class="card card-metric">
@@ -366,7 +365,7 @@
                     </tbody>
                 </table>
 
-                <!-- PIE DE TABLA / PAGINACIÓN -->
+                <!-- PIE DE TABLA -->
                 <div class="table-footer">
                     <small class="muted-text">Mostrando 8 de 128 clientes</small>
                     <small class="muted-text">Totales en MXN · No incluye ventas canceladas o pendientes</small>
