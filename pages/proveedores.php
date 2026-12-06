@@ -7,28 +7,41 @@
 <title>Proveedores - Dulce Nube</title>
 
 <link rel="stylesheet" href="../css/proveedores.css">
+<link rel="stylesheet" href="../css/global.css">
 
 </head>
 <body>
 
-<div class="layout">
+<div class="container">
 
     <aside class="sidebar">
 
-        <h2>dulce nube</h2>
+        <div>
 
-        <ul>
-            <li>Resumen</li>
-            <li>Ventas</li>
-            <li>Inventario</li>
-            <li class="activo">Proveedores</li>
-            <li>Reportes</li>
-            <li>Clientes</li>
-        </ul>
+            <div class="logo">
+                <h2>dulce nube</h2>
+                <span>UN MUNDO DE DULCES</span>
+            </div>
 
-        <div class="footer-menu">
-            <small>Centro de ayuda</small>
-            <p>Sucursal Centro</p>
+            <div class="menu">
+
+                <ul>
+                    <li>Resumen</li>
+                    <li>Ventas</li>
+                    <li>Inventario</li>
+                    <li class="active">Proveedores</li>
+                    <li>Reportes</li>
+                    <li>Clientes</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-branch">
+            <strong>Sucursal Centro</strong>
+            <br>
+            <small>Tu rincón más dulce</small>
         </div>
 
     </aside>
