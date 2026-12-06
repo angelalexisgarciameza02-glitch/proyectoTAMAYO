@@ -30,6 +30,7 @@ body{
     height:35px;
     background:#ff5ba7;
     border-radius:10px;
+    flex-shrink:0; /* Comentario: evita que el logotipo se aplaste */
 }
 
 .contenedor{
@@ -42,6 +43,7 @@ body{
 
 .card{
     width:900px;
+    max-width:100%; /* Comentario: impide que la tarjeta exceda el ancho en tablets/móviles */
     background:white;
     border-radius:16px;
     overflow:hidden;
@@ -109,16 +111,6 @@ input[type="password"]{
     margin-bottom:15px;
 }
 
-.opciones{
-    display:flex;
-    justify-content:space-between;
-    font-size:14px;
-}
-
-.opciones a{
-    color:#ff5ba7;
-}
-
 button{
     width:100%;
     height:45px;
@@ -137,4 +129,38 @@ button{
 
 .registro a{
     color:#ff5ba7;
+}
+
+/* Comentario: Tablets (hasta 1024px) */
+@media (max-width: 1024px){
+    .izquierda{
+        padding:35px;
+    }
+
+    .derecha{
+        padding:40px;
+    }
+}
+
+/* Comentario: Teléfonos (hasta 768px) */
+@media (max-width: 768px){
+    .header{
+        padding:0 16px;
+    }
+
+    .contenedor{
+        padding:16px;
+    }
+
+    .card{
+        grid-template-columns:1fr;
+    }
+
+    .izquierda{
+        padding:28px 22px;
+    }
+
+    .derecha{
+        padding:32px 22px;
+    }
 }
