@@ -83,19 +83,6 @@
                     placeholder="Ingresa tu contraseña"
                 >
 
-                <div class="opciones">
-
-                    <label>
-                        <input type="checkbox">
-                        Recordarme
-                    </label>
-
-                    <a href="#">
-                        ¿Olvidaste tu contraseña?
-                    </a>
-
-                </div>
-
                 <button>
                     Iniciar sesión
                 </button>
