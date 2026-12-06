@@ -32,8 +32,6 @@
 
         <div class="izquierda">
 
-            <small>PANEL DE ADMINISTRACIÓN</small>
-
             <div class="bloques">
 
                 <div></div>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de usuario</title>
+
+    <link rel="stylesheet" href="../css/registro-usuario.css">
+</head>
+<body>
+
+<header class="header">
+
+    <div class="marca">
+
+        <div class="cuadro"></div>
+
+        <div>
+            <h3>dulce nube</h3>
+            <span>UN MUNDO DE DULCES</span>
+        </div>
+
+    </div>
+
+    <small>Centro de ayuda</small>
+
+</header>
+
+<div class="contenedor">
+
+    <div class="card">
+
+        <div class="izquierda">
+
+            <div class="bloques">
+
+                <div></div>
+                <div></div>
+
+            </div>
+
+            <h2>
+                Tu rincón más dulce,
+                bien organizado.
+            </h2>
+
+            <p>
+                Ventas, inventario y clientes en un solo lugar.
+                Todo bajo control.
+            </p>
+
+            <ul>
+
+                <li>✓ Cuida cada venta</li>
+                <li>✓ Mantén tus dulces en orden</li>
+                <li>✓ Conoce mejor a tus clientes</li>
+
+            </ul>
+
+        </div>
+
+        <div class="derecha">
+
+            <h1>Tu cuenta, un dulce comienzo.</h1>
+
+            <p>
+                Regístrate con tu correo y crea una contraseña para acceder a Dulce Nube.
+            </p>
+
+            <form>
+
+                <label>Correo electrónico</label>
+
+                <input
+                    type="email"
+                    placeholder="tucorreo@correo.com"
+                >
+
+                <label>Contraseña</label>
+
+                <input
+                    type="password"
+                    placeholder="Ingresa tu contraseña"
+                >
+
+                <button>
+                    Crear cuenta
+                </button>
+
+            </form>
+
+            <div class="registro">
+
+                ¿Ya tienes una cuenta?
+
+                <a href="#">
+                    Inicia sesión
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
