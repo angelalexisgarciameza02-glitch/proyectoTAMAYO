@@ -19,11 +19,6 @@
     font-size: 14px;
 }
 
-.muted-note {
-    color: #999;
-    font-size: 12px;
-}
-
 /* Distribución de 3 columnas para las tarjetas de clientes */
 .cards-3 {
     grid-template-columns: repeat(3, 1fr);
