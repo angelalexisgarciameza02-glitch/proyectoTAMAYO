@@ -5,7 +5,7 @@
         header("refresh:0; url=inicio-sesion.php");
         die();
     }
-    
+
 ?>
 
 <!DOCTYPE html>
@@ -15,6 +15,7 @@
 <title>Panel de administración</title>
 
 <link rel="stylesheet" href="./css/global.css">
+<link rel="stylesheet" href="./css/panel-administracion.css">
 
 </head>
 <body>
@@ -34,12 +35,36 @@
 
                 <ul>
 
-                    <li class="active">Resumen</li>
-                    <li>Ventas</li>
-                    <li>Inventario</li>
-                    <li>Proveedores</li>
-                    <li>Reportes</li>
-                    <li>Clientes</li>
+                    <li class="active">
+                        <form class="menu-form" method="GET" action="panel-administracion.php">
+                            <input type="submit" class="btn-nav" value="Resumen">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="ventas.php">
+                            <input type="submit" class="btn-nav" value="Ventas">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="inventario.php">
+                            <input type="submit" class="btn-nav" value="Inventario">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="proveedores.php">
+                            <input type="submit" class="btn-nav" value="Proveedores">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="reportes.php">
+                            <input type="submit" class="btn-nav" value="Reportes">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="clientes.php">
+                            <input type="submit" class="btn-nav" value="Clientes">
+                        </form>
+                    </li>
 
                 </ul>
 

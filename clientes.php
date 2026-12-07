@@ -31,14 +31,42 @@
             </div>
 
             <div class="menu">
+
                 <ul>
-                    <li>Resumen</li>
-                    <li>Ventas</li>
-                    <li>Inventario</li>
-                    <li>Proveedores</li>
-                    <li>Reportes</li>
-                    <li class="active">Clientes</li>
+
+                    <li>
+                        <form class="menu-form" method="GET" action="panel-administracion.php">
+                            <input type="submit" class="btn-nav" value="Resumen">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="ventas.php">
+                            <input type="submit" class="btn-nav" value="Ventas">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="inventario.php">
+                            <input type="submit" class="btn-nav" value="Inventario">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="proveedores.php">
+                            <input type="submit" class="btn-nav" value="Proveedores">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="reportes.php">
+                            <input type="submit" class="btn-nav" value="Reportes">
+                        </form>
+                    </li>
+                    <li class="active">
+                        <form class="menu-form" method="GET" action="clientes.php">
+                            <input type="submit" class="btn-nav" value="Clientes">
+                        </form>
+                    </li>
+
                 </ul>
+
             </div>
 
         </div>
@@ -55,7 +83,15 @@
 
         <div class="topbar">
             <h3>Clientes · Dulce Nube</h3>
-            <button class="btn-primary">+ Registrar cliente</button>
+
+            <div>
+                María García
+            </div>
+
+            <form method="POST" action="services/usuario.php">
+                <input type="submit" value="logout" name="req">
+            </form>
+
         </div>
 
         <div class="contenido">
@@ -64,6 +100,12 @@
                 <div>
                     <h1>Quienes hacen tu día más dulce.</h1>
                     <p>Conoce a tus clientes, consulta sus compras y cuida cada relación.</p>
+                    <br><br>
+
+                    <button class="btn-pink">
+                        + Registrar cliente
+                    </button>
+
                 </div>
                 <span class="muted-note">Encargada: María García</span>
             </div>

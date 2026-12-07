@@ -16,7 +16,8 @@
 
 <title>Proveedores - Dulce Nube</title>
 
-<link rel="stylesheet" href="../css/proveedores.css">
+<link rel="stylesheet" href="./css/proveedores.css">
+<link rel="stylesheet" href="./css/global.css">
 
 </head>
 <body>
@@ -35,12 +36,38 @@
             <div class="menu">
 
                 <ul>
-                    <li>Resumen</li>
-                    <li>Ventas</li>
-                    <li>Inventario</li>
-                    <li class="active">Proveedores</li>
-                    <li>Reportes</li>
-                    <li>Clientes</li>
+
+                    <li>
+                        <form class="menu-form" method="GET" action="panel-administracion.php">
+                            <input type="submit" class="btn-nav" value="Resumen">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="ventas.php">
+                            <input type="submit" class="btn-nav" value="Ventas">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="inventario.php">
+                            <input type="submit" class="btn-nav" value="Inventario">
+                        </form>
+                    </li>
+                    <li class="active">
+                        <form class="menu-form" method="GET" action="proveedores.php">
+                            <input type="submit" class="btn-nav" value="Proveedores">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="reportes.php">
+                            <input type="submit" class="btn-nav" value="Reportes">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="clientes.php">
+                            <input type="submit" class="btn-nav" value="Clientes">
+                        </form>
+                    </li>
+
                 </ul>
 
             </div>
@@ -61,9 +88,13 @@
 
             <h3>Proveedores · Dulce Nube</h3>
 
-            <button class="btn-primary">
-                Añadir proveedor
-            </button>
+            <div>
+                María García
+            </div>
+
+            <form method="POST" action="services/usuario.php">
+                <input type="submit" value="logout" name="req">
+            </form>
 
         </div>
 
@@ -74,6 +105,12 @@
             <p>
                 Gestiona tus proveedores y mantén cada entrega bajo control.
             </p>
+
+            <br><br>
+
+            <button class="btn-primary">
+                Añadir proveedor
+            </button>
 
             <div class="cards">
 

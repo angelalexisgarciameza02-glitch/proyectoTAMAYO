@@ -35,12 +35,38 @@
             <div class="menu">
 
                 <ul>
-                    <li>Resumen</li>
-                    <li>Ventas</li>
-                    <li class="active">Inventario</li>
-                    <li>Proveedores</li>
-                    <li>Reportes</li>
-                    <li>Clientes</li>
+
+                    <li>
+                        <form class="menu-form" method="GET" action="panel-administracion.php">
+                            <input type="submit" class="btn-nav" value="Resumen">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="ventas.php">
+                            <input type="submit" class="btn-nav" value="Ventas">
+                        </form>
+                    </li>
+                    <li class="active">
+                        <form class="menu-form" method="GET" action="inventario.php">
+                            <input type="submit" class="btn-nav" value="Inventario">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="proveedores.php">
+                            <input type="submit" class="btn-nav" value="Proveedores">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="reportes.php">
+                            <input type="submit" class="btn-nav" value="Reportes">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="clientes.php">
+                            <input type="submit" class="btn-nav" value="Clientes">
+                        </form>
+                    </li>
+
                 </ul>
 
             </div>

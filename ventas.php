@@ -36,12 +36,38 @@
             <div class="menu">
 
                 <ul>
-                    <li>Resumen</li>
-                    <li class="active">Ventas</li>
-                    <li>Inventario</li>
-                    <li>Proveedores</li>
-                    <li>Reportes</li>
-                    <li>Clientes</li>
+
+                    <li>
+                        <form class="menu-form" method="GET" action="panel-administracion.php">
+                            <input type="submit" class="btn-nav" value="Resumen">
+                        </form>
+                    </li>
+                    <li class="active">
+                        <form class="menu-form" method="GET" action="ventas.php">
+                            <input type="submit" class="btn-nav" value="Ventas">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="inventario.php">
+                            <input type="submit" class="btn-nav" value="Inventario">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="proveedores.php">
+                            <input type="submit" class="btn-nav" value="Proveedores">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="reportes.php">
+                            <input type="submit" class="btn-nav" value="Reportes">
+                        </form>
+                    </li>
+                    <li>
+                        <form class="menu-form" method="GET" action="clientes.php">
+                            <input type="submit" class="btn-nav" value="Clientes">
+                        </form>
+                    </li>
+
                 </ul>
 
             </div>
@@ -62,9 +88,13 @@
 
             <h3>Ventas · Dulce Nube</h3>
 
-            <button>
-                Registrar venta
-            </button>
+            <div>
+                María García
+            </div>
+
+            <form method="POST" action="services/usuario.php">
+                <input type="submit" value="logout" name="req">
+            </form>
 
         </div>
 
@@ -75,6 +105,12 @@
             <p>
                 Registra tus ventas y lleva el control de cada dulce.
             </p>
+
+            <br><br>
+            
+            <button class="btn-pink">
+                Registrar venta
+            </button>
 
             <div class="cards">
 
