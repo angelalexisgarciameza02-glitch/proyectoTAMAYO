@@ -19,7 +19,7 @@
 body{
     background:var(--bg);
     color:var(--text);
-    overflow-x:hidden; /* Comentario: evita desbordamiento horizontal en móviles */
+    overflow-x:hidden;
 }
 
 .container{
@@ -34,7 +34,7 @@ body{
     display:flex;
     flex-direction:column;
     justify-content:space-between;
-    flex-shrink:0; /* Comentario: impide que el sidebar se comprima de más */
+    flex-shrink:0;
 }
 
 .logo{
@@ -80,20 +80,10 @@ body{
     cursor:pointer;
 }
 
-.menu li:hover input[type="submit"].btn-nav{
-    background:var(--primary-light);
-}
-
 .menu li.active input[type="submit"].btn-nav{
     background:var(--pink-light);
     color:var(--pink);
     font-weight:600;
-}
-
-@media (max-width: 768px){
-    .menu li input[type="submit"].btn-nav{
-        padding:10px 12px;
-    }
 }
 
 .footer-branch{
@@ -105,7 +95,7 @@ body{
 
 .main{
     flex:1;
-    min-width:0; /* Comentario: permite que hijos con tablas o grids se encojan bien */
+    min-width:0;
 }
 
 .topbar{
@@ -116,7 +106,7 @@ body{
     justify-content:space-between;
     align-items:center;
     padding:0 30px;
-    gap:12px; /* Comentario: separa elementos si la pantalla es estrecha */
+    gap:12px;
 }
 
 .content{
@@ -223,7 +213,6 @@ th,td{
     margin-bottom:10px;
 }
 
-/* Comentario: Tablets (hasta 1024px) */
 @media (max-width: 1024px){
     .cards{
         grid-template-columns:repeat(2,1fr);
@@ -238,7 +227,6 @@ th,td{
     }
 }
 
-/* Comentario: Teléfonos (hasta 768px) */
 @media (max-width: 768px){
     .container{
         flex-direction:column;
@@ -267,6 +255,10 @@ th,td{
     .menu li{
         padding:10px 12px;
         margin-bottom:0;
+    }
+
+    .menu li input[type="submit"].btn-nav{
+        padding:10px 12px;
     }
 
     .footer-branch{

@@ -110,7 +110,7 @@
                 <span class="muted-note">Encargada: María García</span>
             </div>
 
-            <!-- TARJETAS DE MÉTRICAS (3 columnas como en la imagen) -->
+            <!-- TARJETAS DE MÉTRICAS -->
             <div class="cards cards-3">
 
                 <div class="card">
@@ -211,19 +211,16 @@
                                     <div class="avatar av-pink">LM</div>
                                     <div>
                                         <strong>Lucía Martínez</strong>
-                                        <small>CL-001 · Desde ene 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>lucia.martinez@correo.mx</div>
-                                <small>55 1122 3344</small>
                             </td>
                             <td><strong>24</strong></td>
                             <td><strong>$3,420.00</strong></td>
                             <td class="date-info">
                                 <div>20 oct 2026</div>
-                                <small>13:42</small>
                             </td>
                             <td><span class="estado tag-frecuente">• Frecuente</span></td>
                             <td class="dots">•••</td>
@@ -236,19 +233,16 @@
                                     <div class="avatar av-blue">CH</div>
                                     <div>
                                         <strong>Carlos Hernández</strong>
-                                        <small>CL-002 · Desde feb 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>carlos.h@correo.mx</div>
-                                <small>55 2233 4455</small>
                             </td>
                             <td><strong>18</strong></td>
                             <td><strong>$2,880.00</strong></td>
                             <td class="date-info">
                                 <div>20 oct 2026</div>
-                                <small>13:35</small>
                             </td>
                             <td><span class="estado tag-frecuente">• Frecuente</span></td>
                             <td class="dots">•••</td>
@@ -261,19 +255,16 @@
                                     <div class="avatar av-pink">AL</div>
                                     <div>
                                         <strong>Ana López</strong>
-                                        <small>CL-003 · Desde mar 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>ana.lopez@correo.mx</div>
-                                <small>55 3344 5566</small>
                             </td>
                             <td><strong>12</strong></td>
                             <td><strong>$1,640.00</strong></td>
                             <td class="date-info">
                                 <div>18 oct 2026</div>
-                                <small>11:20</small>
                             </td>
                             <td><span class="estado tag-frecuente">• Frecuente</span></td>
                             <td class="dots">•••</td>
@@ -286,19 +277,16 @@
                                     <div class="avatar av-pink">SR</div>
                                     <div>
                                         <strong>Sofía Ramírez</strong>
-                                        <small>CL-004 · Desde abr 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>sofia.r@correo.mx</div>
-                                <small>55 4455 6677</small>
                             </td>
                             <td><strong>9</strong></td>
                             <td><strong>$1,260.00</strong></td>
                             <td class="date-info">
                                 <div>20 oct 2026</div>
-                                <small>12:56</small>
                             </td>
                             <td><span class="estado tag-habitual">• Habitual</span></td>
                             <td class="dots">•••</td>
@@ -311,19 +299,16 @@
                                     <div class="avatar av-blue">DT</div>
                                     <div>
                                         <strong>Diego Torres</strong>
-                                        <small>CL-005 · Desde may 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>diego.torres@correo.mx</div>
-                                <small>55 5566 7788</small>
                             </td>
                             <td><strong>7</strong></td>
                             <td><strong>$980.00</strong></td>
                             <td class="date-info">
                                 <div>20 oct 2026</div>
-                                <small>12:40</small>
                             </td>
                             <td><span class="estado tag-habitual">• Habitual</span></td>
                             <td class="dots">•••</td>
@@ -336,19 +321,16 @@
                                     <div class="avatar av-pink">VF</div>
                                     <div>
                                         <strong>Valeria Flores</strong>
-                                        <small>CL-006 · Desde jun 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>valeria.f@correo.mx</div>
-                                <small>55 6677 8899</small>
                             </td>
                             <td><strong>5</strong></td>
                             <td><strong>$725.00</strong></td>
                             <td class="date-info">
                                 <div>16 oct 2026</div>
-                                <small>16:05</small>
                             </td>
                             <td><span class="estado tag-habitual">• Habitual</span></td>
                             <td class="dots">•••</td>
@@ -361,19 +343,16 @@
                                     <div class="avatar av-pink">JM</div>
                                     <div>
                                         <strong>José Méndez</strong>
-                                        <small>CL-007 · Desde oct 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>jose.mendez@correo.mx</div>
-                                <small>55 7788 9900</small>
                             </td>
                             <td><strong>2</strong></td>
                             <td><strong>$275.00</strong></td>
                             <td class="date-info">
                                 <div>19 oct 2026</div>
-                                <small>17:32</small>
                             </td>
                             <td><span class="estado tag-nuevo">• Nuevo</span></td>
                             <td class="dots">•••</td>
@@ -386,36 +365,22 @@
                                     <div class="avatar av-blue">MC</div>
                                     <div>
                                         <strong>Mariana Cruz</strong>
-                                        <small>CL-008 · Desde oct 2026</small>
                                     </div>
                                 </div>
                             </td>
                             <td class="contact-info">
                                 <div>mariana.cruz@correo.mx</div>
-                                <small>55 8899 0011</small>
                             </td>
                             <td><strong>1</strong></td>
                             <td><strong>$180.00</strong></td>
                             <td class="date-info">
                                 <div>19 oct 2026</div>
-                                <small>10:48</small>
                             </td>
                             <td><span class="estado tag-nuevo">• Nuevo</span></td>
                             <td class="dots">•••</td>
                         </tr>
                     </tbody>
                 </table>
-
-                <!-- PIE DE TABLA / PAGINACIÓN -->
-                <div class="table-footer">
-                    <small class="muted-text">Mostrando 8 de 128 clientes</small>
-                    <small class="muted-text">Totales en MXN · No incluye ventas canceladas o pendientes</small>
-                    <div class="pagination">
-                        <button type="button" class="page-btn">‹</button>
-                        <button type="button" class="page-btn active">1</button>
-                        <button type="button" class="page-btn">›</button>
-                    </div>
-                </div>
 
             </div>
 

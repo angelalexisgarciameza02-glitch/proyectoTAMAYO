@@ -27,14 +27,6 @@ body{
     padding:0 25px;
 }
 
-.topbar button{
-    background:#ff5ba7;
-    color:white;
-    border:none;
-    padding:12px 20px;
-    border-radius:8px;
-}
-
 .btn-pink{
     background:var(--pink);
     color:var(--white);
@@ -72,10 +64,6 @@ body{
     font-size:inherit;
     font-family:inherit;
     cursor:pointer;
-}
-
-.menu li:hover input[type="submit"].btn-nav{
-    background:var(--primary-light);
 }
 
 .menu li.active input[type="submit"].btn-nav{
