@@ -89,7 +89,7 @@
             <h3>Resumen · Dulce Nube</h3>
 
             <div>
-                María García
+                <?php echo $_SESSION["correo"]; ?>
             </div>
 
             <form method="POST" action="services/usuario.php">
@@ -104,7 +104,7 @@
 
                 <div>
 
-                    <h1>¡Buenos días, María!</h1>
+                    <h1>¡Buenos días!</h1>
 
                     <p>
                         Aquí tienes el resumen de tu tienda de hoy.

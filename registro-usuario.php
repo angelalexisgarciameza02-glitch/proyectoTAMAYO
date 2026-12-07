@@ -77,25 +77,15 @@
                 Regístrate con tu correo y crea una contraseña para acceder a Dulce Nube.
             </p>
 
-            <form>
+            <form method="POST" action="services/usuario.php">
 
-                <label>Correo electrónico</label>
+                <label for="correo">Correo electrónico</label>
+                <input type="correo" name="correo" id="correo" placeholder="tucorreo@correo.com" required>
 
-                <input
-                    type="email"
-                    placeholder="tucorreo@correo.com"
-                >
+                <label for="pass">Contraseña</label>
+                <input type="password" name="pass" id="pass" placeholder="Ingresa tu contraseña" required>
 
-                <label>Contraseña</label>
-
-                <input
-                    type="password"
-                    placeholder="Ingresa tu contraseña"
-                >
-
-                <button>
-                    Crear cuenta
-                </button>
+                <input type="submit" value="Registro" name="req">
 
             </form>
 

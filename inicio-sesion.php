@@ -80,14 +80,12 @@
             <form method="POST" action="services/usuario.php">
 
                 <label for="correo">Correo electrónico</label>
-                <input type="email" name="email" id="correo" placeholder="tucorreo@correo.com" required>
+                <input type="correo" name="correo" id="correo" placeholder="tucorreo@correo.com" required>
 
                 <label for="pass">Contraseña</label>
                 <input type="password" name="pass" id="pass" placeholder="Ingresa tu contraseña" required>
 
-                <button type="submit" name="req" value="Login">
-                    Iniciar sesión
-                </button>
+                <input type="submit" value="Login" name="req">
 
             </form>
 

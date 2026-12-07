@@ -89,7 +89,7 @@
             <h3>Proveedores · Dulce Nube</h3>
 
             <div>
-                María García
+                <?php echo $_SESSION["correo"]; ?>
             </div>
 
             <form method="POST" action="services/usuario.php">
