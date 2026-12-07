@@ -16,8 +16,7 @@
 
 <title>Ventas - Dulce Nube</title>
 
-<link rel="stylesheet" href="./css/ventas.css">
-<link rel="stylesheet" href="./css/global.css">
+<link rel="stylesheet" href="../css/ventas.css">
 
 </head>
 <body>

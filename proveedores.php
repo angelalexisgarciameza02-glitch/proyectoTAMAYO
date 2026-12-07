@@ -16,8 +16,7 @@
 
 <title>Proveedores - Dulce Nube</title>
 
-<link rel="stylesheet" href="./css/proveedores.css">
-<link rel="stylesheet" href="./css/global.css">
+<link rel="stylesheet" href="../css/proveedores.css">
 
 </head>
 <body>

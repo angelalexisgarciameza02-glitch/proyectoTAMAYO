@@ -68,7 +68,8 @@
                 <span class="muted-note">Encargada: María García</span>
             </div>
 
-            <div class="cards">
+            <!-- TARJETAS DE MÉTRICAS (3 columnas como en la imagen) -->
+            <div class="cards cards-3">
 
                 <div class="card">
                     <div class="card-top">
@@ -363,9 +364,10 @@
                     </tbody>
                 </table>
 
-                <div class="panel-footer">
-                    <small class="muted-note">Mostrando 8 de 128 clientes</small>
-                    <small class="muted-note">Totales en MXN · No incluye ventas canceladas o pendientes</small>
+                <!-- PIE DE TABLA / PAGINACIÓN -->
+                <div class="table-footer">
+                    <small class="muted-text">Mostrando 8 de 128 clientes</small>
+                    <small class="muted-text">Totales en MXN · No incluye ventas canceladas o pendientes</small>
                     <div class="pagination">
                         <button type="button" class="page-btn">‹</button>
                         <button type="button" class="page-btn active">1</button>

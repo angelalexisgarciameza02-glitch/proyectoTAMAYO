@@ -127,7 +127,7 @@
 
             </div>
 
-            <!-- Sección inferior en dos columnas (reutilizando .grid-main y .panel) -->
+            <!-- Sección inferior en dos columnas -->
             <div class="grid-main bottom-grid">
 
                 <!-- Productos más vendidos -->
