@@ -29,7 +29,6 @@
     grid-template-columns: repeat(3, 1fr);
 }
 
-/* Tarjetas de métricas */
 .card-top {
     display: flex;
     justify-content: space-between;
@@ -150,7 +149,6 @@
     white-space: nowrap;
 }
 
-/* Columnas, avatares y etiquetas de la tabla */
 .col-check,
 .col-actions {
     width: 40px;

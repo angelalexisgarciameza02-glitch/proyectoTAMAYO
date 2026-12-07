@@ -208,24 +208,6 @@
 
                 <div>
 
-                    <div class="panel quick">
-
-                        <h3>Accesos rápidos</h3>
-
-                        <div class="quick-item">
-                            Ver inventario
-                        </div>
-
-                        <div class="quick-item">
-                            Proveedores
-                        </div>
-
-                        <div class="quick-item">
-                            Reportes
-                        </div>
-
-                    </div>
-
                     <div class="panel quick" style="margin-top:15px;">
 
                         <h3>Alertas de stock</h3>

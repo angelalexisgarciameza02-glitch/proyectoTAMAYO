@@ -107,7 +107,7 @@
                     </button>
 
                 </div>
-                <span class="muted-note">Encargada: María García</span>
+
             </div>
 
             <!-- TARJETAS DE MÉTRICAS -->
