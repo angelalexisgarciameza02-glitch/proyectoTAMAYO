@@ -95,37 +95,3 @@
     padding:12px;
     margin-bottom:10px;
 }
-
-/* Comentario: ajustes responsive específicos del panel (hasta 1024px) */
-@media (max-width: 1024px){
-    .grid-main{
-        grid-template-columns:1fr;
-    }
-
-    .content{
-        padding:20px;
-    }
-}
-
-/* Comentario: ajustes responsive específicos del panel (hasta 768px) */
-@media (max-width: 768px){
-    .footer-branch{
-        margin:12px 16px;
-        padding:12px;
-    }
-
-    .topbar{
-        height:auto;
-        min-height:64px;
-        padding:12px 16px;
-        flex-wrap:wrap;
-    }
-
-    .content{
-        padding:16px;
-    }
-
-    .panel{
-        overflow-x:auto;
-    }
-}

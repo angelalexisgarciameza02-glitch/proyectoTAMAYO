@@ -11,10 +11,12 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Reportes · Dulce Nube</title>
-<link rel="stylesheet" href="./css/global.css">
-<link rel="stylesheet" href="./css/reportes.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reportes · Dulce Nube</title>
+    <link rel="stylesheet" href="./css/reportes.css">
+    <link rel="stylesheet" href="./css/global.css">
 </head>
 <body>
 
@@ -122,17 +124,14 @@
                         <option>Todas las sucursales</option>
                     </select>
                 </div>
-                <small class="compare-note">Comparado con el 1–20 de septiembre</small>
             </div>
 
-            <!-- 3 Tarjetas superiores -->
             <div class="cards cards-3">
 
                 <div class="card card-metric">
                     <div>
                         <small>Ingresos del período</small>
                         <div class="card-value">$68,400.00</div>
-                        <span class="card-delta delta-up">+12.5% frente al periodo anterior</span>
                     </div>
                     <div class="metric-icon icon-pink">📈</div>
                 </div>
@@ -141,7 +140,6 @@
                     <div>
                         <small>Ventas completadas</small>
                         <div class="card-value">420</div>
-                        <span class="card-delta delta-up">+40 ventas frente al periodo anterior</span>
                     </div>
                     <div class="metric-icon icon-blue">🧾</div>
                 </div>
@@ -150,7 +148,6 @@
                     <div>
                         <small>Ticket promedio</small>
                         <div class="card-value">$162.86</div>
-                        <span class="card-delta delta-up">+1.8% frente al periodo anterior</span>
                     </div>
                     <div class="metric-icon icon-beige">$</div>
                 </div>
@@ -183,7 +180,6 @@
                                         <span class="prod-icon icon-pink">🍬</span>
                                         <div>
                                             <strong>Gomitas ositos</strong>
-                                            <small>DN-001</small>
                                         </div>
                                     </div>
                                 </td>
@@ -197,7 +193,6 @@
                                         <span class="prod-icon icon-beige">🍭</span>
                                         <div>
                                             <strong>Paleta arcoíris</strong>
-                                            <small>DN-002</small>
                                         </div>
                                     </div>
                                 </td>
@@ -211,7 +206,6 @@
                                         <span class="prod-icon icon-pink">🍫</span>
                                         <div>
                                             <strong>Trufas de chocolate</strong>
-                                            <small>DN-003</small>
                                         </div>
                                     </div>
                                 </td>
@@ -225,7 +219,6 @@
                                         <span class="prod-icon icon-blue">🥜</span>
                                         <div>
                                             <strong>Chocolate con almendras</strong>
-                                            <small>DN-005</small>
                                         </div>
                                     </div>
                                 </td>
@@ -234,10 +227,6 @@
                             </tr>
                         </tbody>
                     </table>
-
-                    <div class="table-footer-note">
-                        8 productos en catálogo · 1,867 unidades vendidas
-                    </div>
 
                 </div>
 
