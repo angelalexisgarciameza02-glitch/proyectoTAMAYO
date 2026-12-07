@@ -1,3 +1,13 @@
+<?php
+
+    session_start();
+    if(!isset($_SESSION["correo"])){
+        header("refresh:0; url=inicio-sesion.php");
+        die();
+    }
+
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,27 +16,43 @@
 
 <title>Ventas - Dulce Nube</title>
 
-<link rel="stylesheet" href="../css/ventas.css">
+<link rel="stylesheet" href="./css/ventas.css">
+<link rel="stylesheet" href="./css/global.css">
 
 </head>
 <body>
 
-<div class="layout">
+<div class="container">
 
     <aside class="sidebar">
 
-        <h2>dulce nube</h2>
+        <div>
 
-        <ul>
+            <div class="logo">
+                <h2>dulce nube</h2>
+                <span>UN MUNDO DE DULCES</span>
+            </div>
 
-            <li>Resumen</li>
-            <li class="activo">Ventas</li>
-            <li>Inventario</li>
-            <li>Proveedores</li>
-            <li>Reportes</li>
-            <li>Clientes</li>
+            <div class="menu">
 
-        </ul>
+                <ul>
+                    <li>Resumen</li>
+                    <li class="active">Ventas</li>
+                    <li>Inventario</li>
+                    <li>Proveedores</li>
+                    <li>Reportes</li>
+                    <li>Clientes</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-branch">
+            <strong>Sucursal Centro</strong>
+            <br>
+            <small>Tu rincón más dulce</small>
+        </div>
 
     </aside>
 

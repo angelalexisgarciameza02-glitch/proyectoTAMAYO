@@ -1,4 +1,4 @@
 <?php
-header("Location: pages/panel-administracion.php");
+header("Location:inicio-sesion.php");
 exit();
 ?>

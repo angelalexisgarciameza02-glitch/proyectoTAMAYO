@@ -1,10 +1,20 @@
+<?php
+
+    session_start();
+    if(!isset($_SESSION["correo"])){
+        header("refresh:0; url=inicio-sesion.php");
+        die();
+    }
+    
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <title>Panel de administración</title>
 
-<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="./css/global.css">
 
 </head>
 <body>
@@ -56,6 +66,10 @@
             <div>
                 María García
             </div>
+
+            <form method="POST" action="services/usuario.php">
+                <input type="submit" value="logout" name="req">
+            </form>
 
         </div>
 

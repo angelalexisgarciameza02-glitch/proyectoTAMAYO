@@ -1,11 +1,21 @@
+<?php
+
+    session_start();
+    if(!isset($_SESSION["correo"])){
+        header("refresh:0; url=inicio-sesion.php");
+        die();
+    }
+
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio de sesión</title>
+    <title>Registro de usuario</title>
 
-    <link rel="stylesheet" href="../css/inicio-sesion.css">
+    <link rel="stylesheet" href="./css/registro-usuario.css">
 </head>
 <body>
 
@@ -61,10 +71,10 @@
 
         <div class="derecha">
 
-            <h1>¡Qué gusto verte de nuevo!</h1>
+            <h1>Tu cuenta, un dulce comienzo.</h1>
 
             <p>
-                Inicia sesión para continuar con la gestión de tu tienda.
+                Regístrate con tu correo y crea una contraseña para acceder a Dulce Nube.
             </p>
 
             <form>
@@ -83,31 +93,18 @@
                     placeholder="Ingresa tu contraseña"
                 >
 
-                <div class="opciones">
-
-                    <label>
-                        <input type="checkbox">
-                        Recordarme
-                    </label>
-
-                    <a href="#">
-                        ¿Olvidaste tu contraseña?
-                    </a>
-
-                </div>
-
                 <button>
-                    Iniciar sesión
+                    Crear cuenta
                 </button>
 
             </form>
 
             <div class="registro">
 
-                ¿No tienes una cuenta?
+                ¿Ya tienes una cuenta?
 
                 <a href="#">
-                    Regístrate
+                    Inicia sesión
                 </a>
 
             </div>

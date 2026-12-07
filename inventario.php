@@ -1,3 +1,13 @@
+<?php
+
+    session_start();
+    if(!isset($_SESSION["correo"])){
+        header("refresh:0; url=inicio-sesion.php");
+        die();
+    }
+
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,7 +16,7 @@
 
 <title>Inventario</title>
 
-<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="./css/global.css">
 
 </head>
 <body>

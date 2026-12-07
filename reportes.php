@@ -1,10 +1,20 @@
+<?php
+
+    session_start();
+    if(!isset($_SESSION["correo"])){
+        header("refresh:0; url=inicio-sesion.php");
+        die();
+    }
+
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <title>Reportes · Dulce Nube</title>
-<link rel="stylesheet" href="../css/global.css">
-<link rel="stylesheet" href="../css/reportes.css">
+<link rel="stylesheet" href="./css/global.css">
+<link rel="stylesheet" href="./css/reportes.css">
 </head>
 <body>
 
@@ -85,7 +95,7 @@
                 <small class="compare-note">Comparado con el 1–20 de septiembre</small>
             </div>
 
-            <!-- 3 Tarjetas superiores (reutilizando .cards y .card) -->
+            <!-- 3 Tarjetas superiores -->
             <div class="cards cards-3">
 
                 <div class="card card-metric">

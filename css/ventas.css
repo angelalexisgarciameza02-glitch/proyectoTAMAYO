@@ -9,34 +9,7 @@ body{
     background:#f8f3ee;
 }
 
-.layout{
-    display:flex;
-    min-height:100vh;
-}
-
-.sidebar{
-    width:220px;
-    background:white;
-    border-right:1px solid #eee;
-    padding:25px;
-}
-
-.sidebar h2{
-    color:#ff5ba7;
-    margin-bottom:30px;
-}
-
-.sidebar ul{
-    list-style:none;
-}
-
-.sidebar li{
-    padding:12px;
-    border-radius:8px;
-    margin-bottom:5px;
-}
-
-.activo{
+.active{
     background:#ffe5f1;
     color:#ff5ba7;
 }

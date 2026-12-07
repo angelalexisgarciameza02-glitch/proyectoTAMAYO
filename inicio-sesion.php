@@ -1,11 +1,21 @@
+<?php
+
+    session_start();
+    if(isset($_SESSION["correo"])){
+        header("refresh:0; url=panel-administracion.php");
+        die();
+    }
+
+?>
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registro de usuario</title>
+    <title>Inicio de sesión</title>
 
-    <link rel="stylesheet" href="../css/registro-usuario.css">
+    <link rel="stylesheet" href="./css/inicio-sesion.css">
 </head>
 <body>
 
@@ -61,40 +71,32 @@
 
         <div class="derecha">
 
-            <h1>Tu cuenta, un dulce comienzo.</h1>
+            <h1>¡Qué gusto verte de nuevo!</h1>
 
             <p>
-                Regístrate con tu correo y crea una contraseña para acceder a Dulce Nube.
+                Inicia sesión para continuar con la gestión de tu tienda.
             </p>
 
-            <form>
+            <form method="POST" action="services/usuario.php">
 
-                <label>Correo electrónico</label>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" name="email" id="correo" placeholder="tucorreo@correo.com" required>
 
-                <input
-                    type="email"
-                    placeholder="tucorreo@correo.com"
-                >
+                <label for="pass">Contraseña</label>
+                <input type="password" name="pass" id="pass" placeholder="Ingresa tu contraseña" required>
 
-                <label>Contraseña</label>
-
-                <input
-                    type="password"
-                    placeholder="Ingresa tu contraseña"
-                >
-
-                <button>
-                    Crear cuenta
+                <button type="submit" name="req" value="Login">
+                    Iniciar sesión
                 </button>
 
             </form>
 
             <div class="registro">
 
-                ¿Ya tienes una cuenta?
+                ¿No tienes una cuenta?
 
                 <a href="#">
-                    Inicia sesión
+                    Regístrate
                 </a>
 
             </div>
