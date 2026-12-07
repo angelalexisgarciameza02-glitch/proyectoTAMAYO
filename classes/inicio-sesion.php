@@ -35,6 +35,7 @@
                 }
                 else{
                     http_response_code(401);
+                    echo "Correo o contraseña incorrectos.";
                     dbClose();
                     header("refresh:3; url=../inicio-sesion.php");
                     die();
