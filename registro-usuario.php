@@ -1,7 +1,7 @@
 <?php
 
     session_start();
-    if(!isset($_SESSION["correo"])){
+    if(isset($_SESSION["correo"])){
         header("refresh:0; url=inicio-sesion.php");
         die();
     }
@@ -103,9 +103,9 @@
 
                 ¿Ya tienes una cuenta?
 
-                <a href="#">
-                    Inicia sesión
-                </a>
+                <form method="POST" action="inicio-sesion.php">
+                    <input type="submit" value="Login" name="req">
+                </form>
 
             </div>
 

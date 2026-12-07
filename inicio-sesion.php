@@ -95,9 +95,9 @@
 
                 ¿No tienes una cuenta?
 
-                <a href="#">
-                    Regístrate
-                </a>
+                <form method="POST" action="registro-usuario.php">
+                    <input type="submit" value="Registro" name="req">
+                </form>
 
             </div>
 
