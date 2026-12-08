@@ -1,1 +1,0 @@
-console.log("Sistema Cliente iniciado");
