@@ -35,7 +35,7 @@
                 }
                 else{
                     http_response_code(401);
-                    echo "Correo o contraseña incorrectos.";
+                    echo "Correo o contraseña incorrectos";
                     dbClose();
                     header("refresh:3; url=../inicio-sesion.php");
                     die();
@@ -57,18 +57,39 @@
         function registro(){
             $dbc = dbOpen();
 
-            $reqQuery = 'insert into usuarios (correo, pass) values ("'.$this->correo.'", "'.$this->pass.'");';
-            
-            $query = $dbc->prepare($reqQuery);
+            $checkQuery = $dbc->prepare("SELECT COUNT(*) FROM usuarios WHERE correo = ?");
+            $checkQuery->bindParam(1, $this->correo);
+            $checkQuery->execute();
 
-            if($query->execute()){
-                $dbc = dbClose();
-                return true;
+            if($checkQuery->fetchColumn() > 0){
+                http_response_code(409);
+                echo "Este correo ya fue registrado. Intenta con otro o inicia sesión.";
+                dbClose();
+                header("refresh:3; url=../registro-usuario.php");
+                die();
+            }
+
+            $reqQuery = $dbc->prepare("INSERT INTO usuarios (correo, pass) VALUES (?, ?)");
+            $reqQuery->bindParam(1, $this->correo);
+            $reqQuery->bindParam(2, $this->pass);
+
+            if($reqQuery->execute()){
+                http_response_code(201);
+                echo "Tu correo se registró correctamente. Ya puedes iniciar sesión.";
+                dbClose();
+                header("refresh:5; url=../inicio-sesion.php");
+                die();
             }
             else{
-                return false;
+                http_response_code(500);
+                echo "No se pudo completar el registro. Inténtalo de nuevo.";
+                dbClose();
+                header("refresh:5; url=../registro-usuario.php");
+                die();
             }
         }
     }
+
+//https://webreference.com/php/database/prepared-statements/ uso de prepared statements para evitar inyecciones SQL
 
 ?>
